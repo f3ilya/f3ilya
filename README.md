@@ -1,5 +1,5 @@
 # Привет, я Илья! 👋
-### Junior Android Developer | Выпускник Ecole 42
+### Junior Android Developer | Выпускник Ecole 42 и Нетологии
 
 Рад видеть вас в моём профиле! Я создаю современные мобильные приложения под Android на языке Kotlin, проектирую плавные UI-интерфейсы и кастомные анимации. Мой бэкграунд в низкоуровневом и системном программировании (Ecole 42) помогает мне писать оптимизированный, чистый и производительный код.
 
@@ -8,17 +8,22 @@
 ## 🛠️ Технологический стек
 
 - **Языки:** Kotlin, Java (Core, Collections, ООП), C/C++ (алгоритмическая база)
-- **Архитектура:** MVVM, Clean Architecture, MVI
-- **UI & Анимации:** Custom Views (компоненты с нуля), Jetpack Compose, XML Layouts,
-ViewBinding, сложные UI-анимации.
-- **Асинхронность и многопоточность:** Kotlin Coroutines, Flow
+- **Архитектура:** MVVM, Clean Architecture, MVI, Single Activity, Single Source of Truth (SSOT)
+- **UI & Анимации:** Custom Views (компоненты с нуля), Jetpack Compose, XML Layouts, ViewBinding, Material Design 3, сложные UI-анимации
+- **Асинхронность и многопоточность:** Kotlin Coroutines, Flow (`StateFlow`, `SharedFlow`)
 - **Управление зависимостями:** DI (Hilt, Dagger 2)
-- **Сеть и БД:** Retrofit, Room DB, OkHttp, Serialization (Moshi / KotlinX Serialization)
-- **Инструменты:** Git, Android Studio, Gradle, Intellij IDEA
+- **Сеть, БД и пагинация:** Retrofit, Room DB, OkHttp, Jetpack Paging 3 (`RemoteMediator`), Serialization (Gson / Moshi / KotlinX Serialization)
+- **Медиа, карты и отладка:** AndroidX Media3 (ExoPlayer), Yandex MapKit SDK, Glide, LeakCanary
+- **Инструменты:** Git, Android Studio, Gradle, IntelliJ IDEA
 
 ---
 
 ## 📱 Основные проекты
+
+### 💼 [NeWork](../../../NeWork) — Социальная сеть для профессионалов *(Дипломный проект)*
+*Полнофункциональное клиент-серверное Android-приложение для делового общения, организации мероприятий, публикации медиаконтента и ведения профессиональной биографии.*
+- **Стек:** Kotlin, MVVM, Clean Architecture, Hilt, Coroutines, Flow, Room DB, Jetpack Paging 3 (`RemoteMediator`), Retrofit, Media3 (ExoPlayer), Yandex MapKit SDK, Navigation Component, LeakCanary.
+- **Что сделано:** Спроектировал Single Activity архитектуру по принципу Single Source of Truth. Реализовал ленты постов и мероприятий с бесконечной пагинацией, встроенный аудио- и видеоплеер с контролем жизненного цикла, выбор и отображение локаций на Яндекс.Картах, профиль со сворачивающейся шапкой, стеной постов и опытом работы. Провел профилирование памяти с помощью LeakCanary и опубликовал готовую сборку в GitHub Releases.
 
 ### 🛠️ [NMedia](../../../NMedia) — Мобильное приложение социальной сети
 *Клиент-серверное Android-приложение для публикации постов, взаимодействия с контентом и работы с медиа.*
@@ -49,10 +54,10 @@ ViewBinding, сложные UI-анимации.
 
 ## 🎓 Образование и Сертификаты
 
-### 🚀 Нетология (2025 – настоящее время)
+### 🚀 Нетология (2025 – 2026)
 **Профессиональный курс: Android-разработчик**
-- Специализируюсь на проектировании, разработке и поддержке современных мобильных приложений под платформу Android.
-- На практике осваиваю построение современных UI-интерфейсов (как на Jetpack Compose, так и на View-подходе) и внедрение многопоточных архитектурных решений.
+- Успешно завершил обучение и защитил дипломный проект **NeWork** — многомодульное клиент-серверное приложение с пагинацией, медиа и картами.
+- Освоил проектирование, разработку и поддержку современных мобильных приложений под платформу Android на базе Kotlin, MVVM, Clean Architecture, Coroutines/Flow, Room, Hilt и Jetpack Compose.
 
 
 ### 🏅 Ecole 42 / Школа 21 (Выпуск: 21 июня 2023 г.)
@@ -93,7 +98,7 @@ ViewBinding, сложные UI-анимации.
   <img align="left" alt="f3ilya's Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
 </a>
 <a href="https://vk.com/f3_ilya/">
-  <img align="left" alt="f3ilya's Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/vk.svg" />
+  <img align="left" alt="f3ilya's VK" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/vk.svg" />
 </a>
 <a href="mailto:ilya-paranin@mail.ru">
   <img align="left" alt="f3ilya's Mail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/mail-dot-ru.svg" />
